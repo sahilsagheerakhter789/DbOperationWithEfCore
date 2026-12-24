@@ -1,0 +1,11 @@
+@DbOperationWithEfCore_HostAddress = http://localhost:5266
+
+GET {{DbOperationWithEfCore_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{DbOperationWithEfCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
