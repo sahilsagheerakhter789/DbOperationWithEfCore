@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DbOperationWithEfCore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2d2e6c15b860f2ea6defa868aef04c0d11e39b1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e67d09e3a996d4d66caaf9bd29aa42db7b9ebde9")]
 [assembly: System.Reflection.AssemblyProductAttribute("DbOperationWithEfCore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DbOperationWithEfCore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
