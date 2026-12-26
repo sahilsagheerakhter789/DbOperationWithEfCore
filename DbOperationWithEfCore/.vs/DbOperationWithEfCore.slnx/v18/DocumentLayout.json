@@ -3,32 +3,40 @@
   "WorkspaceRootPath": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\dboperationwithefcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\dboperationwithefcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\migrations\\20261224140631_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\migrations\\20261224140631_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\data\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\data\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\data\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\data\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\dboperationwithefcore.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{C9A00F94-1E08-481A-BC8A-33D0FFFC0E81}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Migrations\\20261224140538_AddedNewColumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DbOperationWithEfCore\\Migrations\\20261224140538_AddedNewColumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|d:\\testing project\\src\\projectone\\dboperationwithefcore\\dboperationwithefcore\\dboperationwithefcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA7CFDA-2D35-3CC7-6F29-B9F1DF6863F2}|DbOperationWithEfCore\\DbOperationWithEfCore.csproj|solutionrelative:dboperationwithefcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,100 +58,126 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "Language.cs",
+              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Data\\Language.cs",
+              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Data\\Language.cs",
+              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Data\\Language.cs",
+              "RelativeToolTip": "DbOperationWithEfCore\\Data\\Language.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:16:14.189Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "DbOperationWithEfCore",
               "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
               "RelativeDocumentMoniker": "DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
               "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
               "RelativeToolTip": "DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-24T12:22:01.085Z",
+              "WhenOpened": "2026-12-24T14:09:56.91Z",
               "EditorCaption": "",
               "OwnerCaption": "DbOperationWithEfCore"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "DbOperationWithEfCore\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "AppDBContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Migrations\\AppDBContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Migrations\\AppDBContextModelSnapshot.cs",
+              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Migrations\\AppDBContextModelSnapshot.cs",
+              "RelativeToolTip": "DbOperationWithEfCore\\Migrations\\AppDBContextModelSnapshot.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADAAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T12:21:58.62Z",
+              "WhenOpened": "2026-12-24T14:06:33.857Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Program.cs",
-              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Program.cs",
-              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Program.cs",
-              "RelativeToolTip": "DbOperationWithEfCore\\Program.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAcwCUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "20261224140631_InitDb.cs",
+              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Migrations\\20261224140631_InitDb.cs",
+              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Migrations\\20261224140631_InitDb.cs",
+              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Migrations\\20261224140631_InitDb.cs",
+              "RelativeToolTip": "DbOperationWithEfCore\\Migrations\\20261224140631_InitDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T12:18:34.967Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Properties\\launchSettings.json",
-              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Properties\\launchSettings.json",
-              "RelativeToolTip": "DbOperationWithEfCore\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-24T12:14:44.65Z",
+              "WhenOpened": "2026-12-24T14:06:31.31Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "DbOperationWithEfCore",
-              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
-              "RelativeDocumentMoniker": "DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
-              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
-              "RelativeToolTip": "DbOperationWithEfCore\\DbOperationWithEfCore.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-24T12:14:42.108Z",
-              "EditorCaption": "",
-              "OwnerCaption": "DbOperationWithEfCore"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "DbOperationWithEfCore\\appsettings.Development.json",
-              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\appsettings.Development.json",
-              "RelativeToolTip": "DbOperationWithEfCore\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-24T12:14:36.738Z",
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Data\\AppDBContext.cs",
+              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "DbOperationWithEfCore\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T13:39:51.228Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\appsettings.json",
               "RelativeDocumentMoniker": "DbOperationWithEfCore\\appsettings.json",
               "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\appsettings.json",
               "RelativeToolTip": "DbOperationWithEfCore\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-24T12:14:33.331Z",
+              "WhenOpened": "2026-12-24T13:20:23.281Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Data\\Book.cs",
+              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Data\\Book.cs",
+              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Data\\Book.cs",
+              "RelativeToolTip": "DbOperationWithEfCore\\Data\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T13:49:34.002Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Program.cs",
+              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Program.cs",
+              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Program.cs",
+              "RelativeToolTip": "DbOperationWithEfCore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:41:18.565Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20261224140538_AddedNewColumns.cs",
+              "DocumentMoniker": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Migrations\\20261224140538_AddedNewColumns.cs",
+              "RelativeDocumentMoniker": "DbOperationWithEfCore\\Migrations\\20261224140538_AddedNewColumns.cs",
+              "ToolTip": "D:\\Testing Project\\src\\Projectone\\DbOperationWithEfCore\\DbOperationWithEfCore\\DbOperationWithEfCore\\Migrations\\20261224140538_AddedNewColumns.cs",
+              "RelativeToolTip": "DbOperationWithEfCore\\Migrations\\20261224140538_AddedNewColumns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T14:05:38.922Z",
+              "OwnerCaption": "%3"
             }
           ]
         }
