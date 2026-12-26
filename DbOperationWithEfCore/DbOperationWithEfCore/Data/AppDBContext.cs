@@ -6,8 +6,12 @@ namespace DbOperationWithEfCore.Data
     {
 
         public AppDBContext(DbContextOptions<AppDBContext> options) : base(options)
-        {
-                
+        {                
         }
+
+        public DbSet<Book> Books { get; set; }
+
+        public DbSet<Language> Languages { get; set; } 
+
     }
 }
